@@ -1,0 +1,17 @@
+- name: M.S. in Management Information Systems
+  university: University of Arizona, Eller College of Management
+  location: Tucson, AZ, USA
+  date: 2024 - 2025
+  gpa: 3.7 / 4.0
+  details: >
+    Focus on data analysis, cloud computing, and business systems. Worked as a
+    Teaching Assistant for MIS 541.
+
+- name: B.S. in Management Information Systems
+  university: University of Arizona, Eller College of Management
+  location: Tucson, AZ, USA
+  date: 2021 - 2024
+  gpa: 3.8 / 4.0
+  details: >
+    Coursework in databases, systems management, and business analytics.
+    Completed projects using SQL, Python, and Tableau.

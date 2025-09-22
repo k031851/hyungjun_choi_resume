@@ -1,0 +1,10 @@
+projects:
+  - title: "Predicting University Graduation Rates"
+    subtitle: "University of Arizona"
+    date: "2024"
+    details: |
+      Built a machine learning model to predict the likelihood of professors
+      earning tenure using the Faculty Track dataset (UAIR). Focused on data
+      preprocessing, feature engineering, and model evaluation to generate
+      insights on factors influencing academic outcomes.
+

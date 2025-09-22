@@ -1,0 +1,83 @@
+about:
+  name: Hyungjun Choi
+  tagline: Data Analyst | MIS Specialist
+  phone: "123-456-7890"
+  email: hyungjunchoi@arizona.edu
+  links:
+    - title: LinkedIn
+      url: https://linkedin.com/in/hyungjunchoi
+      icon: fab fa-linkedin
+    - title: GitHub
+      url: https://github.com/yourgithub
+      icon: fab fa-github
+  details: |
+    I am Hyungjun Choi, with a strong academic background in Management
+    Information Systems (MIS) and Economics. I earned both Bachelor's and
+    Master's degrees in MIS from the University of Arizona, and studied
+    Economics in South Korea. 
+
+    My professional experience includes working as a Data Analyst, IT Web
+    Analyst. I also served in the Korean Navy with overseas deployment. I am passionate about solving problems through SQL,
+    Python, Tableau, and cloud technologies.
+
+skills:
+  - groupName: Databases & Visualization
+    list:
+      - SQL (Oracle)
+      - Tableau
+      - Power BI
+
+  - groupName: Programming & Analytics
+    list:
+      - Python
+      - Docker & GitHub
+      - Data Analysis & Visualization
+
+  - groupName: Business & Systems
+    list:
+      - Project Management
+      - Cloud Computing (AWS basics, Databricks)
+      - MIS & Business Analytics
+
+interests:
+  - Data Analytics
+  - Cloud Computing
+  - Global Business
+  - Sports (Soccer, Tennis, Golf, Pickleball)
+  - Cooking & Music
+
+languages:
+  - name: Korean
+    level: Native
+
+  - name: English
+    level: Professional
+    certificates:
+      - "TOEFL: 109"
+
+awards:
+  - title: "Korean Navy Deployment"
+    date: "2017 - 2019"
+    subtitle: "Cheonghae Unit Overseas Deployment"
+    details: >
+      Served in the Republic of Korea Navy with deployment to Somalia,
+      contributing to supply and logistics operations.
+
+  - title: "Website Migration Project"
+    date: "2023"
+    subtitle: "University of Arizona Campus Web Services"
+    details: >
+      Led a 100+ page website migration, improving site performance and usability.
+
+certificates:
+  - title: "SQL for Data Science"
+    subtitle: Coursera
+    date: "2023"
+
+  - title: "Tableau Analyst Fundamentals"
+    subtitle: Tableau
+    date: "2024"
+
+  - title: "Docker & Cloud Basics"
+    subtitle: University Coursework
+    date: "2025"
